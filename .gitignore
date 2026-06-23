@@ -1,0 +1,13 @@
+.vscode/tasks.json
+__azurite_db_blob__.json
+__azurite_db_blob_extent__.json
+__azurite_db_queue__.json
+__azurite_db_queue_extent__.json
+__azurite_db_table__.json
+__blobstorage__/5801d3e2-e91f-4dc7-a1df-5ffa06f3aaeb
+api/.vscode/extensions.json
+CST8921_Lab6_Level2_Static_Site_Code_First.md
+.vscode/extensions.json
+.vscode/launch.json
+.vscode/settings.json
+.env
